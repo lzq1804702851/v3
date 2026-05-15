@@ -1,0 +1,40 @@
+// ============================================
+// 全局颜色变量 — 科幻淡蓝色主题
+// ============================================
+
+// --- 主色调 ---
+$color-primary: #409eff;
+$color-primary-light: #79bbff;
+$color-primary-lighter: #a0cfff;
+$color-primary-lightest: #d9ecff;
+$color-primary-dark: #337ecc;
+
+// --- 强调色 ---
+$color-accent: #00d4ff;
+$color-accent-light: #5be0ff;
+$color-accent-glow: rgba(0, 212, 255, 0.3);
+
+// --- 背景色 ---
+$color-bg-base: #0a1929;
+$color-bg-surface: #0d2137;
+$color-bg-elevated: #132f4c;
+$color-bg-overlay: rgba(13, 33, 55, 0.95);
+$color-bg-hover: rgba(0, 212, 255, 0.08);
+$color-bg-active: rgba(0, 212, 255, 0.15);
+
+// --- 文字色 ---
+$color-text-primary: #e0e8f0;
+$color-text-secondary: #8b9eb0;
+$color-text-tertiary: #5a6f84;
+$color-text-inverse: #0a1929;
+
+// --- 边框色 ---
+$color-border-base: rgba(64, 158, 255, 0.2);
+$color-border-light: rgba(64, 158, 255, 0.1);
+$color-border-active: rgba(0, 212, 255, 0.5);
+
+// --- 功能色 ---
+$color-success: #00e676;
+$color-warning: #ffc107;
+$color-danger: #ff5252;
+$color-info: #40c4ff;

@@ -1,0 +1,632 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - heading "V3 组件展示" [level=1] [ref=e5]
+    - link "返回主系统" [ref=e6] [cursor=pointer]:
+      - /url: /
+  - navigation [ref=e7]:
+    - button "按钮" [ref=e8] [cursor=pointer]
+    - button "Tab栏" [ref=e9] [cursor=pointer]
+    - button "右键菜单" [ref=e10] [cursor=pointer]
+    - button "跑马灯" [ref=e11] [cursor=pointer]
+    - button "时间选择器" [ref=e12] [cursor=pointer]
+    - button "表格" [ref=e13] [cursor=pointer]
+    - button "甘特图" [ref=e14] [cursor=pointer]
+    - button "可折叠容器" [ref=e15] [cursor=pointer]
+    - button "可缩放容器" [ref=e16] [cursor=pointer]
+    - button "图标库" [ref=e17] [cursor=pointer]
+    - button "字体库" [ref=e18] [cursor=pointer]
+    - button "表单" [active] [ref=e19] [cursor=pointer]
+    - button "悬浮标牌" [ref=e20] [cursor=pointer]
+    - button "提示牌" [ref=e21] [cursor=pointer]
+  - main [ref=e22]:
+    - generic [ref=e23]:
+      - heading "按钮 Button" [level=2] [ref=e24]
+      - paragraph [ref=e25]: 科幻风格按钮组件，支持 5 种类型、3 种尺寸、加载状态和禁用状态。
+      - generic [ref=e26]:
+        - heading "按钮类型" [level=3] [ref=e27]
+        - generic [ref=e28]:
+          - button "默认按钮" [ref=e29] [cursor=pointer]
+          - button "主要按钮" [ref=e30] [cursor=pointer]
+          - button "成功按钮" [ref=e31] [cursor=pointer]
+          - button "警告按钮" [ref=e32] [cursor=pointer]
+          - button "危险按钮" [ref=e33] [cursor=pointer]
+      - generic [ref=e34]:
+        - heading "按钮尺寸" [level=3] [ref=e35]
+        - generic [ref=e36]:
+          - button "小号按钮" [ref=e37] [cursor=pointer]
+          - button "中号按钮" [ref=e38] [cursor=pointer]
+          - button "大号按钮" [ref=e39] [cursor=pointer]
+      - generic [ref=e40]:
+        - heading "按钮状态" [level=3] [ref=e41]
+        - generic [ref=e42]:
+          - button "点击加载" [ref=e43] [cursor=pointer]
+          - button "禁用状态" [disabled] [ref=e44]
+          - button "禁用危险" [disabled] [ref=e45]
+      - generic [ref=e46]:
+        - heading "发光按钮（特殊场景）" [level=3] [ref=e47]
+        - generic [ref=e48]:
+          - button "发光主要" [ref=e49] [cursor=pointer]
+          - button "发光危险" [ref=e50] [cursor=pointer]
+          - button "发光成功" [ref=e51] [cursor=pointer]
+    - generic [ref=e52]:
+      - heading "Tab栏 Tab" [level=2] [ref=e53]
+      - paragraph [ref=e54]: 标签页导航组件，支持 v-model 双向绑定和下划线指示器动画。
+      - generic [ref=e55]:
+        - heading "基础 Tab（顶部导航风格）" [level=3] [ref=e56]
+        - generic [ref=e57]:
+          - generic [ref=e58]:
+            - generic [ref=e59] [cursor=pointer]: 综合态势
+            - generic [ref=e60] [cursor=pointer]: 兵力部署
+            - generic [ref=e61] [cursor=pointer]: 作战方案
+            - generic [ref=e62] [cursor=pointer]: 情报分析
+          - generic [ref=e64]: 当前中东战区态势总览：以军持续加沙地面行动，美军航母战斗群部署波斯湾。
+      - generic [ref=e65]:
+        - heading "紧凑 Tab（兵力面板风格）" [level=3] [ref=e66]
+        - generic [ref=e67]:
+          - generic [ref=e68]:
+            - generic [ref=e69] [cursor=pointer]: 美军兵力
+            - generic [ref=e70] [cursor=pointer]: 以军兵力
+            - generic [ref=e71] [cursor=pointer]: 伊朗兵力
+          - generic [ref=e73]: 美军：艾森豪威尔号航母战斗群 | F-35A | 爱国者防空连
+      - generic [ref=e74]:
+        - heading "发光指示器 Tab（情报面板风格）" [level=3] [ref=e75]
+        - generic [ref=e76]:
+          - generic [ref=e77]:
+            - generic [ref=e78] [cursor=pointer]: 卫星侦察
+            - generic [ref=e79] [cursor=pointer]: 信号情报
+            - generic [ref=e80] [cursor=pointer]: 开源情报
+          - generic [ref=e82]: "卫星侦察: KH-11过境 | 热成像检测到异常活动"
+    - generic [ref=e83]:
+      - heading "右键菜单 ContextMenu" [level=2] [ref=e84]
+      - paragraph [ref=e85]: 自定义右键弹出菜单，支持分割线、图标、危险操作高亮，适用于地图标注和目标操作。
+      - generic [ref=e86]:
+        - heading "在下方区域点击右键触发菜单" [level=3] [ref=e87]
+        - generic [ref=e89]:
+          - generic [ref=e90]: ⊕
+          - generic [ref=e91]: 右键点击此区域 — 模拟地图目标操作菜单
+    - generic [ref=e92]:
+      - heading "跑马灯 Marquee" [level=2] [ref=e93]
+      - paragraph [ref=e94]: 支持横向和纵向滚动，用于实时态势播报和事件日志展示。
+      - generic [ref=e95]:
+        - heading "横向跑马灯（实时态势播报）" [level=3] [ref=e96]
+        - generic [ref=e98]:
+          - generic [ref=e99]: "⚠ 威胁预警: 伊朗弹道导弹部队进入战备状态 📢 态势更新: 以军第162师在拉法持续推进 🚨 红海警报: 胡塞武装发射反舰导弹 📡 情报速报: 截获黎巴嫩方向加密通信增加340% 🛡 防空状态: 美军驱逐舰成功拦截3枚巡航导弹 📍 位置更新: 艾森豪威尔号航母战斗群通过霍尔木兹海峡"
+          - generic [ref=e100]: "⚠ 威胁预警: 伊朗弹道导弹部队进入战备状态 📢 态势更新: 以军第162师在拉法持续推进 🚨 红海警报: 胡塞武装发射反舰导弹 📡 情报速报: 截获黎巴嫩方向加密通信增加340% 🛡 防空状态: 美军驱逐舰成功拦截3枚巡航导弹 📍 位置更新: 艾森豪威尔号航母战斗群通过霍尔木兹海峡"
+      - generic [ref=e101]:
+        - heading "纵向跑马灯（事件时间轴）" [level=3] [ref=e102]
+        - generic [ref=e104]:
+          - generic [ref=e105]:
+            - generic [ref=e106]: 14:35
+            - generic [ref=e108]: 美军CENTCOM更新战区态势图
+          - generic [ref=e109]:
+            - generic [ref=e110]: 14:32
+            - generic [ref=e112]: 系统自动同步卫星情报数据
+          - generic [ref=e113]:
+            - generic [ref=e114]: 14:28
+            - generic [ref=e116]: "预警: 伊朗无人机群活动异常"
+          - generic [ref=e117]:
+            - generic [ref=e118]: 14:22
+            - generic [ref=e120]: 以军完成加沙南部清剿第3阶段
+          - generic [ref=e121]:
+            - generic [ref=e122]: 14:18
+            - generic [ref=e124]: 胡塞武装向红海商船发射导弹
+          - generic [ref=e125]:
+            - generic [ref=e126]: 14:15
+            - generic [ref=e128]: 爱国者防空系统进入待命状态
+          - generic [ref=e129]:
+            - generic [ref=e130]: 14:10
+            - generic [ref=e132]: 分析师加载剧本A推演数据
+          - generic [ref=e133]:
+            - generic [ref=e134]: 14:05
+            - generic [ref=e136]: "网络攻击检测: 23,417次/24h"
+          - generic [ref=e137]:
+            - generic [ref=e138]: 14:35
+            - generic [ref=e140]: 美军CENTCOM更新战区态势图
+          - generic [ref=e141]:
+            - generic [ref=e142]: 14:32
+            - generic [ref=e144]: 系统自动同步卫星情报数据
+          - generic [ref=e145]:
+            - generic [ref=e146]: 14:28
+            - generic [ref=e148]: "预警: 伊朗无人机群活动异常"
+          - generic [ref=e149]:
+            - generic [ref=e150]: 14:22
+            - generic [ref=e152]: 以军完成加沙南部清剿第3阶段
+          - generic [ref=e153]:
+            - generic [ref=e154]: 14:18
+            - generic [ref=e156]: 胡塞武装向红海商船发射导弹
+          - generic [ref=e157]:
+            - generic [ref=e158]: 14:15
+            - generic [ref=e160]: 爱国者防空系统进入待命状态
+          - generic [ref=e161]:
+            - generic [ref=e162]: 14:10
+            - generic [ref=e164]: 分析师加载剧本A推演数据
+          - generic [ref=e165]:
+            - generic [ref=e166]: 14:05
+            - generic [ref=e168]: "网络攻击检测: 23,417次/24h"
+    - generic [ref=e169]:
+      - heading "时间选择器 TimePicker" [level=2] [ref=e170]
+      - paragraph [ref=e171]: 用于选择推演时间范围、情报时间窗口和事件时间定位。
+      - generic [ref=e172]:
+        - heading "系统时间" [level=3] [ref=e173]
+        - generic [ref=e174]: 2026-05-15 01:41:04 UTC+8
+      - generic [ref=e175]:
+        - heading "日期选择" [level=3] [ref=e176]
+        - generic [ref=e177]:
+          - generic [ref=e178]:
+            - generic [ref=e179]: 选择日期
+            - textbox [ref=e180]
+          - generic [ref=e181]:
+            - generic [ref=e182]: 选择时间
+            - textbox [ref=e183]
+      - generic [ref=e184]:
+        - heading "时间范围选择" [level=3] [ref=e185]
+        - generic [ref=e186]:
+          - button "今日" [ref=e187] [cursor=pointer]
+          - button "近24小时" [ref=e188] [cursor=pointer]
+          - button "近7天" [ref=e189] [cursor=pointer]
+          - button "近30天" [ref=e190] [cursor=pointer]
+          - button "自定义" [ref=e191] [cursor=pointer]
+        - generic [ref=e192]:
+          - generic [ref=e193]:
+            - generic [ref=e194]: 开始时间
+            - textbox [ref=e195]
+          - generic [ref=e196]:
+            - generic [ref=e197]: 结束时间
+            - textbox [ref=e198]
+      - generic [ref=e199]:
+        - heading "关键事件时间轴" [level=3] [ref=e200]
+        - generic [ref=e201]:
+          - generic [ref=e202]:
+            - generic [ref=e203]: 2024-10-07
+            - generic [ref=e204]: ──
+            - generic [ref=e205]: 哈马斯突袭以色列
+          - generic [ref=e206]:
+            - generic [ref=e207]: 2024-10-08
+            - generic [ref=e208]: ──
+            - generic [ref=e209]: 以色列宣战
+          - generic [ref=e210]:
+            - generic [ref=e211]: 2024-04-13
+            - generic [ref=e212]: ──
+            - generic [ref=e213]: 伊朗直接打击以色列
+          - generic [ref=e214]:
+            - generic [ref=e215]: 2024-01-28
+            - generic [ref=e216]: ──
+            - generic [ref=e217]: 约旦美军基地遇袭
+          - generic [ref=e218]:
+            - generic [ref=e219]: 2023-11-19
+            - generic [ref=e220]: ──
+            - generic [ref=e221]: 胡塞武装开始袭击红海商船
+    - generic [ref=e222]:
+      - heading "表格 Table" [level=2] [ref=e223]
+      - paragraph [ref=e224]: 数据表格组件，支持排序、筛选和状态标签，适用于兵力清单和目标列表。
+      - generic [ref=e225]:
+        - generic [ref=e226]:
+          - textbox "搜索兵力/装备..." [ref=e227]: 航母
+          - generic [ref=e228]: 共 1 条记录
+        - table [ref=e230]:
+          - rowgroup [ref=e231]:
+            - row "ID 名称 类型 位置 状态 威胁等级 更新" [ref=e232]:
+              - columnheader "ID" [ref=e233] [cursor=pointer]
+              - columnheader "名称" [ref=e234] [cursor=pointer]
+              - columnheader "类型" [ref=e235] [cursor=pointer]
+              - columnheader "位置" [ref=e236] [cursor=pointer]
+              - columnheader "状态" [ref=e237] [cursor=pointer]
+              - columnheader "威胁等级" [ref=e238] [cursor=pointer]
+              - columnheader "更新" [ref=e239] [cursor=pointer]
+          - rowgroup [ref=e240]:
+            - row "1 艾森豪威尔号航母 航母战斗群 波斯湾 活跃 高 14:32" [ref=e241]:
+              - cell "1" [ref=e242]
+              - cell "艾森豪威尔号航母" [ref=e243]
+              - cell "航母战斗群" [ref=e244]
+              - cell "波斯湾" [ref=e245]
+              - cell "活跃" [ref=e246]:
+                - generic [ref=e247]: 活跃
+              - cell "高" [ref=e248]:
+                - generic [ref=e249]: 高
+              - cell "14:32" [ref=e250]
+    - generic [ref=e321]:
+      - heading "甘特图 Gantt Chart" [level=2] [ref=e322]
+      - paragraph [ref=e323]: 作战行动时序甘特图，展示推演剧本中各阶段作战行动的时间安排。
+      - generic [ref=e324]:
+        - 'heading "剧本A: 全面升级 — 48小时推演时序" [level=3] [ref=e325]'
+        - generic [ref=e326]:
+          - generic [ref=e327]:
+            - generic [ref=e328]: 作战阶段
+            - generic [ref=e329]:
+              - generic [ref=e330]: T+0h
+              - generic [ref=e331]: T+6h
+              - generic [ref=e332]: T+12h
+              - generic [ref=e333]: T+18h
+              - generic [ref=e334]: T+24h
+              - generic [ref=e335]: T+30h
+              - generic [ref=e336]: T+36h
+              - generic [ref=e337]: T+42h
+              - generic [ref=e338]: T+48h
+          - generic [ref=e339]:
+            - generic [ref=e340]: "第一阶段: 打击"
+            - generic [ref=e341]:
+              - generic [ref=e342]:
+                - generic [ref=e343]: 伊朗弹道导弹齐射
+                - generic [ref=e346]: 3h
+              - generic [ref=e347]:
+                - generic [ref=e348]: 无人机蜂群发射
+                - generic [ref=e351]: 5h
+              - generic [ref=e352]:
+                - generic [ref=e353]: 巡航导弹发射
+                - generic [ref=e356]: 4h
+          - generic [ref=e357]:
+            - generic [ref=e358]: "第二阶段: 拦截"
+            - generic [ref=e359]:
+              - generic [ref=e360]:
+                - generic [ref=e361]: 箭-3高空拦截
+                - generic [ref=e364]: 2h
+              - generic [ref=e365]:
+                - generic [ref=e366]: 大卫弹弓中程拦截
+                - generic [ref=e369]: 3h
+              - generic [ref=e370]:
+                - generic [ref=e371]: 铁穹短程拦截
+                - generic [ref=e374]: 4h
+              - generic [ref=e375]:
+                - generic [ref=e376]: 美军驱逐舰海基拦截
+                - generic [ref=e379]: 3h
+          - generic [ref=e380]:
+            - generic [ref=e381]: "第三阶段: 反击"
+            - generic [ref=e382]:
+              - generic [ref=e383]:
+                - generic [ref=e384]: 以军F-35I出动
+                - generic [ref=e387]: 6h
+              - generic [ref=e388]:
+                - generic [ref=e389]: 美军B-2轰炸机编队
+                - generic [ref=e392]: 8h
+              - generic [ref=e393]:
+                - generic [ref=e394]: 网络战攻击启动
+                - generic [ref=e397]: 12h
+          - generic [ref=e398]:
+            - generic [ref=e399]: "第四阶段: 评估"
+            - generic [ref=e400]:
+              - generic [ref=e401]:
+                - generic [ref=e402]: 战损评估(BDA)
+                - generic [ref=e405]: 6h
+              - generic [ref=e406]:
+                - generic [ref=e407]: 后续行动决策
+                - generic [ref=e410]: 4h
+        - generic [ref=e411]:
+          - generic [ref=e412]: 打击
+          - generic [ref=e414]: 拦截
+          - generic [ref=e416]: 反击
+          - generic [ref=e418]: 网络战
+          - generic [ref=e420]: 评估/决策
+    - generic [ref=e422]:
+      - heading "可折叠容器 Collapsible" [level=2] [ref=e423]
+      - paragraph [ref=e424]: 可展开/折叠的内容面板，支持手风琴模式和默认展开项。
+      - generic [ref=e425]:
+        - heading "手风琴模式（多选展开）" [level=3] [ref=e426]
+        - generic [ref=e427]:
+          - generic [ref=e428]:
+            - generic [ref=e429] [cursor=pointer]:
+              - generic [ref=e430]: ▸
+              - generic [ref=e431]: 综合态势概要
+              - generic [ref=e432]: 已展开
+            - generic [ref=e433]: "当前中东战区态势总览：以军持续加沙地面行动，美军航母战斗群部署波斯湾，伊朗革命卫队在霍尔木兹海峡增兵。冲突等级: 高。"
+          - generic [ref=e434]:
+            - generic [ref=e435] [cursor=pointer]:
+              - generic [ref=e436]: ▸
+              - generic [ref=e437]: 美军兵力部署
+              - generic [ref=e438]: 已展开
+            - generic [ref=e439]: 艾森豪威尔号航母战斗群(波斯湾) | F-35A中队(阿联酋) | 爱国者防空连(以色列) | 特种作战群(约旦)
+          - generic [ref=e441] [cursor=pointer]:
+            - generic [ref=e442]: ▸
+            - generic [ref=e443]: 伊朗兵力部署
+            - generic [ref=e444]: 已折叠
+          - generic [ref=e446] [cursor=pointer]:
+            - generic [ref=e447]: ▸
+            - generic [ref=e448]: 当前作战方案
+            - generic [ref=e449]: 已折叠
+      - generic [ref=e450]:
+        - heading "带边框高亮的折叠面板" [level=3] [ref=e451]
+        - generic [ref=e453]:
+          - generic [ref=e456] [cursor=pointer]: 实时态势面板
+          - generic [ref=e457]: 实时更新中 — 14:32 以军第162师在拉法推进 | 14:18 胡塞武装发射反舰导弹
+    - generic [ref=e458]:
+      - heading "可缩放容器 ScalableContainer" [level=2] [ref=e459]
+      - paragraph [ref=e460]: 支持缩放的内容容器，适用于地图区域缩放、态势图放大查看等场景。
+      - generic [ref=e461]:
+        - heading "拖拽缩放容器（模拟态势面板）" [level=3] [ref=e462]
+        - generic [ref=e463]:
+          - button "-" [ref=e464] [cursor=pointer]
+          - slider [ref=e465]: "100"
+          - button "+" [ref=e466] [cursor=pointer]
+          - generic [ref=e467]: 100%
+          - button "重置" [ref=e468] [cursor=pointer]
+        - generic [ref=e471]:
+          - generic [ref=e474]: 美军航母
+          - generic [ref=e477]: 以军阵地
+          - generic [ref=e480]: 伊朗基地
+          - generic [ref=e483]: 胡塞导弹
+          - generic [ref=e486]: 约旦
+    - generic [ref=e487]:
+      - heading "图标库 Icons" [level=2] [ref=e488]
+      - paragraph [ref=e489]: 项目使用的图标和符号集合，基于 Unicode 符号 + Iconify 图标库。
+      - generic [ref=e490]:
+        - heading "军事行动" [level=3] [ref=e491]
+        - generic [ref=e492]:
+          - generic [ref=e493]:
+            - generic [ref=e494]: ⊕
+            - generic [ref=e495]: 目标
+          - generic [ref=e496]:
+            - generic [ref=e497]: ⊘
+            - generic [ref=e498]: 锁定
+          - generic [ref=e499]:
+            - generic [ref=e500]: ◎
+            - generic [ref=e501]: 追踪
+          - generic [ref=e502]:
+            - generic [ref=e503]: ⚡
+            - generic [ref=e504]: 威胁
+          - generic [ref=e505]:
+            - generic [ref=e506]: 🛡
+            - generic [ref=e507]: 防御
+          - generic [ref=e508]:
+            - generic [ref=e509]: ⚔
+            - generic [ref=e510]: 攻击
+          - generic [ref=e511]:
+            - generic [ref=e512]: ◈
+            - generic [ref=e513]: 详情
+          - generic [ref=e514]:
+            - generic [ref=e515]: ✎
+            - generic [ref=e516]: 标注
+      - generic [ref=e517]:
+        - heading "状态指示" [level=3] [ref=e518]
+        - generic [ref=e519]:
+          - generic [ref=e520]:
+            - generic [ref=e521]: ●
+            - generic [ref=e522]: 在线
+          - generic [ref=e523]:
+            - generic [ref=e524]: ●
+            - generic [ref=e525]: 警戒
+          - generic [ref=e526]:
+            - generic [ref=e527]: ●
+            - generic [ref=e528]: 危险
+          - generic [ref=e529]:
+            - generic [ref=e530]: ●
+            - generic [ref=e531]: 离线
+          - generic [ref=e532]:
+            - generic [ref=e533]: ▲
+            - generic [ref=e534]: 上升
+          - generic [ref=e535]:
+            - generic [ref=e536]: ▼
+            - generic [ref=e537]: 下降
+          - generic [ref=e538]:
+            - generic [ref=e539]: ◆
+            - generic [ref=e540]: 关键
+          - generic [ref=e541]:
+            - generic [ref=e542]: ○
+            - generic [ref=e543]: 待定
+      - generic [ref=e544]:
+        - heading "功能操作" [level=3] [ref=e545]
+        - generic [ref=e546]:
+          - generic [ref=e547]:
+            - generic [ref=e548]: ⌕
+            - generic [ref=e549]: 搜索
+          - generic [ref=e550]:
+            - generic [ref=e551]: ☰
+            - generic [ref=e552]: 菜单
+          - generic [ref=e553]:
+            - generic [ref=e554]: ▤
+            - generic [ref=e555]: 报告
+          - generic [ref=e556]:
+            - generic [ref=e557]: ⇄
+            - generic [ref=e558]: 共享
+          - generic [ref=e559]:
+            - generic [ref=e560]: ↗
+            - generic [ref=e561]: 导出
+          - generic [ref=e562]:
+            - generic [ref=e563]: ⚙
+            - generic [ref=e564]: 设置
+          - generic [ref=e565]:
+            - generic [ref=e566]: ✕
+            - generic [ref=e567]: 关闭
+          - generic [ref=e568]:
+            - generic [ref=e569]: ☰
+            - generic [ref=e570]: 列表
+      - generic [ref=e571]:
+        - heading "情报标记" [level=3] [ref=e572]
+        - generic [ref=e573]:
+          - generic [ref=e574]:
+            - generic [ref=e575]: ◉
+            - generic [ref=e576]: 核心目标
+          - generic [ref=e577]:
+            - generic [ref=e578]: ☆
+            - generic [ref=e579]: 关注点
+          - generic [ref=e580]:
+            - generic [ref=e581]: △
+            - generic [ref=e582]: 预警区
+          - generic [ref=e583]:
+            - generic [ref=e584]: ▢
+            - generic [ref=e585]: 监控区
+          - generic [ref=e586]:
+            - generic [ref=e587]: ⬡
+            - generic [ref=e588]: 责任区
+          - generic [ref=e589]:
+            - generic [ref=e590]: ⊙
+            - generic [ref=e591]: 雷达扫描
+          - generic [ref=e592]:
+            - generic [ref=e593]: ⊕
+            - generic [ref=e594]: 集结点
+          - generic [ref=e595]:
+            - generic [ref=e596]: ⊗
+            - generic [ref=e597]: 禁飞区
+      - generic [ref=e598]:
+        - heading "Unicode 符号参考" [level=3] [ref=e599]
+        - generic [ref=e600]:
+          - generic [ref=e601]:
+            - generic [ref=e602]: 箭头 方向和导航
+            - generic [ref=e603]: → ← ↑ ↓ ↔ ↕ ⇐ ⇒ ⇑ ⇓
+          - generic [ref=e604]:
+            - generic [ref=e605]: 几何形状 状态和标记
+            - generic [ref=e606]: ■ □ ▪ ▫ ▬ ▲ △ ▼ ▽ ◆ ◇ ○ ● ◎
+          - generic [ref=e607]:
+            - generic [ref=e608]: 数学符号 数据计算
+            - generic [ref=e609]: ≈ ≠ ≤ ≥ ± × ÷ ∑ ∞ √ ∫
+          - generic [ref=e610]:
+            - generic [ref=e611]: 特殊符号 标记和强调
+            - generic [ref=e612]: ★ ☆ ☀ ☁ ☂ ⚡ ♠ ♥ ♦ ♣ ✦ ✧
+    - generic [ref=e613]:
+      - heading "字体库 Fonts" [level=2] [ref=e614]
+      - paragraph [ref=e615]: 项目使用的字体族集合，包括界面字体、数字显示字体和代码字体。
+      - generic [ref=e616]:
+        - heading "界面字体 — Microsoft YaHei / PingFang SC" [level=3] [ref=e617]
+        - generic [ref=e618]:
+          - paragraph [ref=e619]: V3 兵棋推演系统
+          - paragraph [ref=e620]: "当前中东战区态势总览：以军持续加沙地面行动，美军航母战斗群部署波斯湾，伊朗革命卫队在霍尔木兹海峡增兵。冲突等级: 高。"
+          - paragraph [ref=e621]:
+            - generic [ref=e622]: 12px 极小
+            - generic [ref=e623]: 13px 小
+            - generic [ref=e624]: 14px 标准
+            - generic [ref=e625]: 16px 中
+            - generic [ref=e626]: 18px 大
+            - generic [ref=e627]: 20px 特大
+            - generic [ref=e628]: 24px 标题
+            - generic [ref=e629]: 32px 大标题
+      - generic [ref=e630]:
+        - heading "数字显示字体 — Orbitron / DIN Alternate" [level=3] [ref=e631]
+        - generic [ref=e632]:
+          - generic [ref=e633]:
+            - generic [ref=e634]:
+              - generic [ref=e635]: 14:35:27
+              - generic [ref=e636]: 系统时间
+            - generic [ref=e637]:
+              - generic [ref=e638]: "055.2431"
+              - generic [ref=e639]: 纬度 N
+            - generic [ref=e640]:
+              - generic [ref=e641]: "044.3687"
+              - generic [ref=e642]: 经度 E
+            - generic [ref=e643]:
+              - generic [ref=e644]: 5,500 KM
+              - generic [ref=e645]: 海拔
+          - generic [ref=e646]:
+            - generic [ref=e647]:
+              - generic [ref=e648]: "17"
+              - generic [ref=e649]: 活跃威胁
+            - generic [ref=e650]:
+              - generic [ref=e651]: 99%
+              - generic [ref=e652]: 拦截成功率
+            - generic [ref=e653]:
+              - generic [ref=e654]: 45天
+              - generic [ref=e655]: 弹药储备
+            - generic [ref=e656]:
+              - generic [ref=e657]: "8"
+              - generic [ref=e658]: 在线用户
+      - generic [ref=e659]:
+        - heading "代码字体 — Fira Code / Consolas" [level=3] [ref=e660]
+        - code [ref=e663]: "{ \"scenario\": \"剧本A: 全面升级\", \"missileCount\": 1000, \"interceptRate\": 0.88, \"status\": \"ACTIVE\", \"targets\": [\"Tel Aviv\", \"Haifa\", \"Dimona\"] }"
+    - generic [ref=e664]:
+      - heading "表单 Form" [level=2] [ref=e665]
+      - paragraph [ref=e666]: 科幻风格表单组件，用于推演参数配置和方案创建。
+      - generic [ref=e667]:
+        - heading "推演剧本配置表单" [level=3] [ref=e668]
+        - generic [ref=e669]:
+          - generic [ref=e670]:
+            - generic [ref=e671]:
+              - generic [ref=e672]: 剧本名称
+              - textbox "输入剧本名称" [ref=e673]: "剧本A: 全面升级"
+            - generic [ref=e674]:
+              - generic [ref=e675]: 冲突类型
+              - combobox [ref=e676]:
+                - option "全面升级" [selected]
+                - option "有限打击"
+                - option "海上封锁"
+                - option "代理人战争"
+          - generic [ref=e677]:
+            - generic [ref=e678]:
+              - generic [ref=e679]: 导弹数量
+              - spinbutton [ref=e680]: "1000"
+            - generic [ref=e681]:
+              - generic [ref=e682]: 拦截系统
+              - combobox [ref=e683]:
+                - option "箭-3 (高空拦截)" [selected]
+                - option "大卫弹弓 (中程)"
+                - option "铁穹 (短程)"
+                - option "萨德 (战区高空)"
+          - generic [ref=e684]:
+            - generic [ref=e685]:
+              - generic [ref=e686]: 开始时间
+              - textbox [ref=e687]: 2024-10-07T06:00
+            - generic [ref=e688]:
+              - generic [ref=e689]: 能见度
+              - generic [ref=e690]:
+                - generic [ref=e691] [cursor=pointer]: 极好
+                - generic [ref=e693] [cursor=pointer]: 良好
+                - generic [ref=e695] [cursor=pointer]: 一般
+                - generic [ref=e697] [cursor=pointer]: 差
+          - generic [ref=e700]:
+            - generic [ref=e701]: "风速 (km/h): 15"
+            - slider [ref=e702]: "15"
+          - generic [ref=e704]:
+            - generic [ref=e705]: 剧本描述
+            - textbox "描述推演背景和假设条件..." [ref=e706]: 假设伊朗发射1000枚弹道导弹齐射，美以联合拦截系统应对。
+          - generic [ref=e707]:
+            - generic [ref=e709] [cursor=pointer]:
+              - generic [ref=e710]: ✓
+              - text: 自动保存推演数据
+            - generic [ref=e712] [cursor=pointer]: 显示详细日志
+          - generic [ref=e714]:
+            - button "启动推演" [ref=e715] [cursor=pointer]
+            - button "重置参数" [ref=e716] [cursor=pointer]
+    - generic [ref=e717]:
+      - heading "悬浮标牌 FloatingBadge" [level=2] [ref=e718]
+      - paragraph [ref=e719]: 悬浮信息标牌组件，用于地图目标标注、兵力标识和快速信息预览。
+      - generic [ref=e720]:
+        - heading "目标信息标牌（点击查看详情）" [level=3] [ref=e721]
+        - generic [ref=e722]:
+          - generic [ref=e723] [cursor=pointer]:
+            - generic [ref=e724]:
+              - generic [ref=e726]: CVN-69 艾森豪威尔号
+              - generic [ref=e727]: 航母战斗群
+            - generic [ref=e728]: 25.3°N 51.2°E
+          - generic [ref=e729] [cursor=pointer]:
+            - generic [ref=e730]:
+              - generic [ref=e732]: F-35A Lightning II
+              - generic [ref=e733]: 隐身战斗机
+            - generic [ref=e734]: 24.4°N 54.7°E
+          - generic [ref=e735] [cursor=pointer]:
+            - generic [ref=e736]:
+              - generic [ref=e738]: Emad 弹道导弹
+              - generic [ref=e739]: 中程弹道导弹
+            - generic [ref=e740]: 32.6°N 51.5°E
+      - generic [ref=e741]:
+        - heading "迷你标牌（地图标注风格）" [level=3] [ref=e742]
+        - generic [ref=e743]:
+          - generic [ref=e746]: 美军航母
+          - generic [ref=e749]: 以军阵地
+          - generic [ref=e752]: 伊朗基地
+          - generic [ref=e755]: 胡塞导弹
+          - generic [ref=e758]: 商船编队
+          - generic [ref=e761]: 禁飞区
+    - generic [ref=e762]:
+      - heading "提示牌 Tooltip" [level=2] [ref=e763]
+      - paragraph [ref=e764]: 信息提示组件，支持悬浮触发和点击触发，用于显示详细说明和参数解释。
+      - generic [ref=e765]:
+        - heading "悬浮提示（鼠标悬停触发）" [level=3] [ref=e766]
+        - generic [ref=e767]:
+          - generic [ref=e768]: "[?] 威胁等级"
+          - generic [ref=e769]: "[?] 拦截概率"
+      - generic [ref=e770]:
+        - heading "点击提示（点击触发，再次点击关闭）" [level=3] [ref=e771]
+        - generic [ref=e772]:
+          - generic [ref=e773] [cursor=pointer]: ⓘ 导弹射程
+          - generic [ref=e774] [cursor=pointer]: ⓘ 伤亡预估
+      - generic [ref=e775]:
+        - heading "内联提示（始终可见）" [level=3] [ref=e776]
+        - generic [ref=e777]:
+          - generic [ref=e778]:
+            - generic [ref=e779]: ⚠
+            - generic [ref=e780]:
+              - text: "当前威胁等级:"
+              - strong [ref=e781]: 高
+              - text: — 伊朗弹道导弹部队进入战备状态
+          - generic [ref=e782]:
+            - generic [ref=e783]: ℹ
+            - generic [ref=e784]: "推演引擎运行正常 | 数据库延迟: 12ms | 在线用户: 8"
+          - generic [ref=e785]:
+            - generic [ref=e786]: ✓
+            - generic [ref=e787]: "拦截系统就绪: 箭-3 | 大卫弹弓 | 铁穹 | 萨德"

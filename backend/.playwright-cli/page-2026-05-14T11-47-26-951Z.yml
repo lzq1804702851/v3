@@ -1,0 +1,7 @@
+- generic [ref=e4]:
+  - heading "V3应用平台" [level=1] [ref=e5]
+  - generic [ref=e6]:
+    - textbox "用户名" [ref=e8]: admin
+    - textbox "密码" [ref=e10]: admin123
+    - paragraph [ref=e12]: 资源不存在
+    - button "登 录" [ref=e11] [cursor=pointer]

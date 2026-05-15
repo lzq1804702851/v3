@@ -1,0 +1,23 @@
+- generic [ref=e12]:
+  - banner [ref=e13]:
+    - heading "V3应用平台" [level=1] [ref=e15]
+    - navigation
+    - generic [ref=e16]:
+      - generic [ref=e17]: 管理员
+      - button "退出" [ref=e18] [cursor=pointer]
+  - generic [ref=e19]:
+    - complementary [ref=e20]:
+      - navigation [ref=e21]:
+        - generic [ref=e23] [cursor=pointer]: 首页
+        - generic [ref=e25] [cursor=pointer]: 监控中心
+        - generic [ref=e27] [cursor=pointer]: 拓扑管理
+        - generic [ref=e29] [cursor=pointer]: 流程管理
+        - generic [ref=e31] [cursor=pointer]: 系统设置
+      - button "<" [ref=e32] [cursor=pointer]
+    - generic [ref=e33]:
+      - generic [ref=e36]:
+        - heading "首页" [level=2] [ref=e37]
+        - paragraph [ref=e38]: 欢迎使用 V3 应用平台
+      - generic [ref=e42] [cursor=pointer]:
+        - generic [ref=e43]: 输出 / 日志
+        - generic [ref=e44]: v
