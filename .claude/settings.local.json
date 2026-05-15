@@ -29,7 +29,9 @@
       "Bash(BASE_URL=http://localhost:5175 npx playwright test --reporter=line)",
       "Bash(taskkill //F //IM node.exe)",
       "Bash(netstat -ano)",
-      "Bash(npx playwright-cli *)"
+      "Bash(npx playwright-cli *)",
+      "Bash(git remote *)",
+      "Bash(git push *)"
     ]
   }
 }
